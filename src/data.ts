@@ -19,7 +19,7 @@ export const profile: Profile = {
   headerQuote: "Your future is built by what you do today, not what you plan tomorrow",
   location: "Vizianagaram, Andhra Pradesh, India",
   email: "saipraveenbali47@gmail.com",
-  linkedin: "https://www.linkedin.com/in/bali-sai-praveen-cse-b8008934b",
+  linkedin: "https://www.linkedin.com/in/sai-praveen-bali-89936a33a",
   github: "https://github.com/saipraveenbali47-code",
   roles: [
     "Software Engineering Student",
@@ -241,7 +241,7 @@ export const codingProfiles: CodingProfile[] = [
   },
   {
     name: "LinkedIn",
-    url: "https://www.linkedin.com/in/bali-sai-praveen-cse-b8008934b",
+    url: "https://www.linkedin.com/in/sai-praveen-bali-89936a33a",
     icon: "ri-linkedin-box-fill",
     label: "Bali Sai Praveen",
   },
