@@ -408,6 +408,7 @@ ul, ol {
 }
 
 .progress-wrap svg.progress-circle path {
+  fill: none;
   stroke: var(--button-bg);
   stroke-width: 4;
   box-sizing: border-box;
